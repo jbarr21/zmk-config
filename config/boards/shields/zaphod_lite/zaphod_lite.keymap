@@ -51,6 +51,7 @@
             #binding-cells = <2>;
             tapping_term_ms = <200>;
             flavor = "tap-preferred";
+            require-prior-idle-ms = <125>;
             bindings = <&kp>, <&kp>;
         };
     };
