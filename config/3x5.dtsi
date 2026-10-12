@@ -117,6 +117,7 @@ ZMK_BEHAVIOR(hmr, hold_tap,  // right-hand HRMs
     flavor = "balanced";
     tapping-term-ms = <200>;
     quick-tap-ms = <QUICK_TAP_MS>;
+    retro-tap;
 };
 
 &sk {
@@ -160,6 +161,7 @@ ZMK_BEHAVIOR(lt2, hold_tap,
     flavor = "balanced";
     tapping-term-ms = <200>;
     quick-tap-ms = <QUICK_TAP_MS>;
+    retro-tap;
     bindings = <&mo>, <&bsp_del>;
 )
 
