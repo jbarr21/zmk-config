@@ -16,11 +16,9 @@
 #define FUN_L 5
 #define MED_L 6
 
-// Quick tap helps repeat space/backspace; retro tap prevents a held thumb key
-// from activating its layer until it is used with another key.
+// Quick tap helps repeat space/backspace.
 &lt {
     quick-tap-ms = <200>;
-    retro-tap;
 };
 
 / {

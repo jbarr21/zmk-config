@@ -15,10 +15,6 @@
     continue-list = <UNDERSCORE MINUS>;
 };
 
-&lt {
-    retro-tap;
-};
-
 / {
     combos {
         compatible = "zmk,combos";
