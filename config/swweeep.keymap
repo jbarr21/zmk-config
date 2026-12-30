@@ -1,3 +1,4 @@
+#define LAYER_TAP_DISPLAY
 #include "../zmk-nodefree-config/keypos_def/keypos_36keys.h"
 #include "extra_keys_thumbs_three.h"
 #include "3x5.dtsi"

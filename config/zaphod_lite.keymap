@@ -1,4 +1,5 @@
 #define TWO_THUMBS
+#define LAYER_TAP_DISPLAY
 
 #include "../zmk-nodefree-config/keypos_def/keypos_34keys.h"
 #include "3x5.dtsi"

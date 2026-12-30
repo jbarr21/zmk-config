@@ -17,6 +17,10 @@
     continue-list = <UNDERSCORE MINUS>;
 };
 
+&lt {
+    retro-tap;
+};
+
 / {
     combos {
         compatible = "zmk,combos";
@@ -48,6 +52,7 @@
             tapping-term-ms = <200>;
             quick_tap_ms = <0>;
             flavor = "balanced";
+            require-prior-idle-ms = <125>;
             bindings = <&kp>, <&kp>;
         };
         hs: homerow_shift {
@@ -57,6 +62,7 @@
             tapping-term-ms = <175>;
             quick_tap_ms = <0>;
             flavor = "balanced";
+            require-prior-idle-ms = <125>;
             bindings = <&kp>, <&kp>;
         };
     };

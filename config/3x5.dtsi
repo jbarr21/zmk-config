@@ -75,6 +75,13 @@
 
 #define TAPPING_TERM_MS 280
 #define QUICK_TAP_MS 175
+#define REQUIRE_PRIOR_IDLE_MS 125
+
+#ifdef LAYER_TAP_DISPLAY
+    #define LAYER_RETRO_TAP
+#else
+    #define LAYER_RETRO_TAP retro-tap;
+#endif
 
 #define KEYS_L LT0 LT1 LT2 LT3 LT4 LM0 LM1 LM2 LM3 LM4 LB0 LB1 LB2 LB3 LB4  // left-hand keys
 #define KEYS_R RT0 RT1 RT2 RT3 RT4 RM0 RM1 RM2 RM3 RM4 RB0 RB1 RB2 RB3 RB4  // right-hand keys
@@ -88,7 +95,7 @@ ZMK_BEHAVIOR(hml, hold_tap,  // left-hand HRMs
     flavor = "balanced";
     tapping-term-ms = <280>;
     quick-tap-ms = <QUICK_TAP_MS>;
-    global-quick-tap;                             // supported by ZMK v0.3
+    require-prior-idle-ms = <REQUIRE_PRIOR_IDLE_MS>;
     bindings = <&kp>, <&kp>;
     hold-trigger-key-positions = <KEYS_R THUMBS>;
     hold-trigger-on-release;                      // requires PR #1423
@@ -98,7 +105,7 @@ ZMK_BEHAVIOR(hmr, hold_tap,  // right-hand HRMs
     flavor = "balanced";
     tapping-term-ms = <280>;
     quick-tap-ms = <QUICK_TAP_MS>;
-    global-quick-tap;                             // supported by ZMK v0.3
+    require-prior-idle-ms = <REQUIRE_PRIOR_IDLE_MS>;
     bindings = <&kp>, <&kp>;
     hold-trigger-key-positions = <KEYS_L THUMBS>;
     hold-trigger-on-release;                      // requires PR #1423
@@ -114,6 +121,7 @@ ZMK_BEHAVIOR(hmr, hold_tap,  // right-hand HRMs
     flavor = "balanced";
     tapping-term-ms = <200>;
     quick-tap-ms = <QUICK_TAP_MS>;
+    LAYER_RETRO_TAP
 };
 
 &sk {
@@ -157,6 +165,7 @@ ZMK_BEHAVIOR(lt2, hold_tap,
     flavor = "balanced";
     tapping-term-ms = <200>;
     quick-tap-ms = <QUICK_TAP_MS>;
+    LAYER_RETRO_TAP
     bindings = <&mo>, <&bsp_del>;
 )
 

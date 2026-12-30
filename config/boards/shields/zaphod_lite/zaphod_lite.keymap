@@ -16,8 +16,10 @@
 #define FUN_L 5
 #define MED_L 6
 
-// Using layer taps on thumbs, having quick tap as well helps w/ repeating space/backspace
-&lt { quick_tap_ms = <200>; };
+// Quick tap helps repeat space/backspace.
+&lt {
+    quick-tap-ms = <200>;
+};
 
 / {
     combos {
@@ -51,6 +53,7 @@
             #binding-cells = <2>;
             tapping_term_ms = <200>;
             flavor = "tap-preferred";
+            require-prior-idle-ms = <125>;
             bindings = <&kp>, <&kp>;
         };
     };
@@ -140,4 +143,3 @@
         };
     };
 };
-
